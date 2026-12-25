@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T10:58+08:00",
- "count": 64,
+ "updated_at": "2026-12-25T10:46+08:00",
+ "count": 65,
  "open_count": 3,
  "items": [
   {
@@ -29,6 +29,15 @@
    "publish_date": "2026-01-30",
    "deadline": "2026-12-31",
    "status": "报名中"
+  },
+  {
+   "title": "2027年度新职业征集工作开始",
+   "url": "https://www.eol.cn/news/yaowen/202612/t20261224_2810678.shtml",
+   "source": "中国教育在线",
+   "level": "national",
+   "publish_date": "2026-12-24",
+   "deadline": null,
+   "status": "进行中"
   },
   {
    "title": "案例评析：好心“帮忙”却变成了“帮凶”【中学版征稿】",
